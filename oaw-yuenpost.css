@@ -2,7 +2,7 @@
 .yuenpost-head,
 .yuenpost-cont { border-radius:7px;border:1px solid #ddd;margin:3px;overflow:hidden; }
 
-.yuenpost-head { padding:30px;background-image:var(--yimg),var(--ygrad);background-size:cover;background-position:center right;background-blend-mode:screen;background-size:cover;background-repeat:no-repeat;font-size:0px;border-color:#ddd;box-shadow:inset 0px 0px 0px 100px rgba(220,220,220,0.3); }
+.yuenpost-head { padding:35px;background-image:var(--yimg),var(--ygrad);background-size:cover;background-position:center right;background-blend-mode:screen;background-size:cover;background-repeat:no-repeat;font-size:0px;border-color:#ddd;box-shadow:inset 0px 0px 0px 100px rgba(220,220,220,0.3); }
 .yuenpost-head font { display:block;width:max-content;border-radius:3px;padding:2px 4px;font:700 13px urbanist;line-height:15px;background:#fefefe;border:1px solid #ddd;color:#777; }
 .yp-right font { margin-left:auto; }
 .yp-right { background-position:center left; }
