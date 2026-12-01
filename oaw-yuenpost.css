@@ -16,6 +16,8 @@
 .yuenpost-cont p i { opacity:0.7; }
 .yuenpost-cont font { display:block;margin-top:10px;padding-top:10px;font-size:12px;line-height:14px;border-top:1px solid #ddd;color:#999 }
 
+.yuenpost-cont p .dice-roll { all:inherit; }
+
 .yuenpost a,
 .yuenpost b,
 .yuenpost-cont span { background:var(--ygrad);background-clip:text;-webkit-background-clip:text;color:transparent; }
