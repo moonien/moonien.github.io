@@ -9,7 +9,7 @@
 
 .yuenema-notes { height:250px;margin-top:-250px;padding:50px;box-sizing:border-box;display:flex;flex-flow:row nowrap;align-items:center;position:relative; }
 .yuenema-notes span { opacity:0.5;font-size:120px;margin-right:-55px; }
-.yuenema-notes font { position:relative;display:block;width:max-content;border-radius:3px;padding:2px 4px;font:700 13px urbanist;line-height:15px;background:#fefefe;border:1px solid #ddd;color:#777; }
+.yuenema-notes font { text-transform:uppercase;position:relative;display:block;width:max-content;border-radius:3px;padding:2px 4px;font:700 13px urbanist;line-height:15px;background:#fefefe;border:1px solid #ddd;color:#777; }
 
 .yuenema a,
 .yuenema b,
